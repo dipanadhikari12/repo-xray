@@ -1,0 +1,11 @@
+[project]
+name = "repo-xray"
+version = "0.1.0"
+description = "AI Agent Skill and zero-dependency CLI toolkit for codebase cartography, complexity hotspots, and dependency blast-radius analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "adhik" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
